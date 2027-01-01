@@ -1,0 +1,30 @@
+2027-01-01 10:33:48.306539+11:00
+claude-haiku-5-5       none  right 20/24 | first word median 0.52s | done median 0.77s p90 1.13s max 1.20s
+claude-sonnet-5-6      low   right 24/24 | first word median 1.01s | done median 1.23s p90 1.97s max 2.18s
+claude-opus-5-6        low   right 24/24 | first word median 0.97s | done median 1.28s p90 1.88s max 2.31s
+gpt-6-luna             none  right 15/24 | first word median 0.72s | done median 1.04s p90 1.26s max 1.79s
+gpt-6.1-terra          none  right 24/24 | first word median 1.01s | done median 1.27s p90 2.29s max 3.05s
+gemini-4-neon-xhigh    low   right 16/16 | first word median 3.44s | done median 3.58s p90 4.88s max 5.39s
+gemini-3.5-flash-lite  none  right 15/24 | first word median 0.85s | done median 0.92s p90 1.14s max 1.15s
+claude-haiku-5-5 MISS how long until 5pm PST -> Melbourne is AEDT (UTC+11) on 1 January 2027, so 10:33 Melbourne is 23:33 UTC on 31 December, and 5pm PST (UTC-8) on 31 December 2026 is 01:00 UTC on 1 January 2027, whic
+claude-haiku-5-5 MISS hours and minutes left before 9:30pm in London -> Current time in Melbourne is 10:33 on Friday 1 January 2027, which is 23:33 UTC on 31 December 2026, so London (GMT, UTC+0) is at 23:33 on 31 December, and 9:30pm London 
+claude-haiku-5-5 MISS how long until 5pm PST -> It's 7 hours and 33 minutes until 5pm PST, which is 2027-01-01 01:00 UTC... wait, let me correct that: 5pm PST is 01:00 UTC on January 1, 2027, so from 23:33 UTC that is 
+claude-haiku-5-5 MISS hours and minutes left before 9:30pm in London -> Melbourne is at 10:34 on 1 January 2027 (UTC+11), which is 23:34 on 31 December 2026 UTC, so London (UTC+0 in winter) is at 23:34 on 31 December, meaning 9:30pm London on
+gpt-6-luna MISS how long until 5pm PST -> Assuming PST means UTC−8, it’s 7 hours 27 minutes until 5 pm PST.
+gpt-6-luna MISS hours and minutes left before 9:30pm in London -> There are 11 hours and 57 minutes until 9:30 pm in London.
+gpt-6-luna MISS how many days until 14 March 2027 -> There are 73 days until 14 March 2027.
+gpt-6-luna MISS how long until 5pm PST -> Assuming PST means UTC−8, it’s 13 hours 27 minutes until 5 pm PST.
+gpt-6-luna MISS hours and minutes left before 9:30pm in London -> There are 23 hours and 57 minutes until 9:30 pm in London.
+gpt-6-luna MISS how many days until 14 March 2027 -> There are 73 days until 14 March 2027.
+gpt-6-luna MISS how long until 5pm PST -> Assuming PST means UTC−8, it’s 13 hours 26 minutes until 5 pm PST.
+gpt-6-luna MISS hours and minutes left before 9:30pm in London -> There are 11 hours and 56 minutes left until 9:30pm in London.
+gpt-6-luna MISS how many days until 14 March 2027 -> There are 73 days until 14 March 2027.
+gemini-3.5-flash-lite MISS how long until 5pm PST -> There are 11 hours and 27 minutes until 5pm PST.
+gemini-3.5-flash-lite MISS hours and minutes left before 9:30pm in London -> There are 10 hours and 57 minutes left until 9:30pm in London.
+gemini-3.5-flash-lite MISS 9am Tuesday in Melbourne is what time in New York -> 9am Tuesday in Melbourne is 6pm Monday in New York.
+gemini-3.5-flash-lite MISS how long until 5pm PST -> There are approximately 11 hours and 27 minutes until 5 PM PST.
+gemini-3.5-flash-lite MISS hours and minutes left before 9:30pm in London -> There are 10 hours and 57 minutes left before 9:30 pm in London.
+gemini-3.5-flash-lite MISS 9am Tuesday in Melbourne is what time in New York -> 9am Tuesday in Melbourne is 6pm Monday in New York.
+gemini-3.5-flash-lite MISS how long until 5pm PST -> It is approximately 12 hours and 26 minutes until 5 PM PST.
+gemini-3.5-flash-lite MISS hours and minutes left before 9:30pm in London -> There are 10 hours and 56 minutes left before 9:30pm in London.
+gemini-3.5-flash-lite MISS 9am Tuesday in Melbourne is what time in New York -> 9am Tuesday in Melbourne is 7pm Monday in New York.

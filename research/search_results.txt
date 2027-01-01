@@ -1,0 +1,13 @@
+truth 26.15.1
+claude-haiku-5-5      1.59s searches=1 RIGHT '26.15.1'
+claude-haiku-5-5      1.80s searches=1 RIGHT '26.15.1'
+claude-haiku-5-5      1.95s searches=1 RIGHT '26.15.1'
+claude-sonnet-5-6     2.74s searches=1 RIGHT '26.15.1'
+claude-sonnet-5-6     5.47s searches=1 RIGHT '26.15.1'
+claude-sonnet-5-6     3.39s searches=1 RIGHT '26.15.1'
+gpt-6-luna            5.16s searches=1 RIGHT 'v26.15.1'
+gpt-6-luna            3.74s searches=1 RIGHT 'v26.15.1'
+gpt-6-luna            3.56s searches=1 RIGHT 'v26.15.1'
+gpt-6.1-terra         4.25s searches=1 RIGHT 'v26.15.1 ([thestacksentinel.com](https://thestacksentinel.com/nodejs/releases/?utm_source='
+gpt-6.1-terra         4.27s searches=1 RIGHT 'v26.15.1 ([nodejs.org](https://nodejs.org/en/download/current/?utm_source=openai))'
+gpt-6.1-terra         3.81s searches=1 RIGHT 'v26.15.1 ([nodejs.org](https://nodejs.org/en/download/current/?utm_source=openai))'

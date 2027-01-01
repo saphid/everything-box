@@ -1,0 +1,66 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "everything-box",
+  "title": "Everything Box",
+  "description": "Ask anything from Raycast. Times, dates, maths and units are worked out on this Mac; the rest goes to a fast model with web search.",
+  "icon": "icon.png",
+  "author": "saphid",
+  "platforms": ["macOS"],
+  "categories": ["Productivity"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask Anything",
+      "subtitle": "Everything Box",
+      "description": "Answer a question, then follow up, or hand it to T3 Chat or T3 Code.",
+      "keywords": ["ai", "search", "google", "question"],
+      "mode": "view",
+      "arguments": [{ "name": "question", "placeholder": "Question", "type": "text", "required": false }]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "model",
+      "title": "Model",
+      "description": "Haiku answers sooner and gets more wrong.",
+      "type": "dropdown",
+      "required": false,
+      "default": "claude-sonnet-5-6",
+      "data": [
+        { "title": "Sonnet 5.6 (recommended)", "value": "claude-sonnet-5-6" },
+        { "title": "Haiku 5.5 (faster)", "value": "claude-haiku-5-5" }
+      ]
+    },
+    {
+      "name": "endpoint",
+      "title": "Model Server",
+      "description": "Address of the Anthropic-compatible server. Leave empty to read it from ~/.config/everything-box/endpoint.",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "https://api.anthropic.com"
+    },
+    {
+      "name": "keyFile",
+      "title": "Key File",
+      "description": "File holding the model server's API key.",
+      "type": "textfield",
+      "required": false,
+      "default": "~/.config/everything-box/key"
+    }
+  ],
+  "dependencies": { "@raycast/api": "^2.14.1" },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "install:local": "bash install-local.sh",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test test/*.test.mts"
+  }
+}
